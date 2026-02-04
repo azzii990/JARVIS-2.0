@@ -1,0 +1,31 @@
+{
+    "user_name": "Azim",
+    "preferences": {
+        "response_style": "formal_respectful",
+        "humor_level": "moderate",
+        "verbosity": "concise",
+        "topics_of_interest": [],
+        "favorite_apps": [],
+        "favorite_websites": [],
+        "favorite_music": []
+    },
+    "personality_traits": {
+        "wit": 0.7,
+        "formality": 0.8,
+        "enthusiasm": 0.6,
+        "empathy": 0.7
+    },
+    "conversation_history": [],
+    "learned_patterns": {
+        "common_requests": {},
+        "preferred_responses": {},
+        "feedback_history": []
+    },
+    "stats": {
+        "total_interactions": 0,
+        "commands_executed": 0,
+        "ai_queries": 0,
+        "positive_feedback": 0,
+        "negative_feedback": 0
+    }
+}
